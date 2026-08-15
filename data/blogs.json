@@ -1,0 +1,56 @@
+[
+  {
+    "id": 2,
+    "title": "Understanding REST APIs",
+    "author": "Aisha",
+    "content": "REST APIs allow clients and servers to communicate using standard HTTP methods such as GET, POST, PUT, PATCH, and DELETE."
+  },
+  {
+    "id": 4,
+    "title": "Bootstrap for Beginners",
+    "author": "Sarah",
+    "content": "Bootstrap provides a responsive grid system and pre-built components that help developers build beautiful interfaces quickly and efficiently .\r\n~Sarah"
+  },
+  {
+    "id": 5,
+    "title": "Node.js Event Loop Explained",
+    "author": "David",
+    "content": "The event loop enables Node.js to perform non-blocking I/O operations efficiently by handling asynchronous callbacks."
+  },
+  {
+    "id": 6,
+    "title": "Introduction to Middleware",
+    "author": "Emily",
+    "content": "Middleware functions execute during the request-response cycle and can modify requests, responses, or end the cycle."
+  },
+  {
+    "id": 7,
+    "title": "CRUD operations for backend !",
+    "author": "mustafa",
+    "content": "CRUD -----> Create, Read, Update, Delete this are main or basic building blocks for CRUD operations to design REST APIs "
+  },
+  {
+    "id": 8,
+    "title": "fjdlskjflsdkf",
+    "author": "flksdjfklsd",
+    "content": "fskodfksdkfldkfdsfsdfds fsdklfjdsklfjsd"
+  },
+  {
+    "id": 9,
+    "title": "What is Server-Side Rendering?",
+    "author": "Sophia",
+    "content": "Server-side rendering generates HTML on the server before sending it to the browser, improving SEO and initial page load."
+  },
+  {
+    "id": 11,
+    "title": "NEET UG experience ",
+    "author": "faiza",
+    "content": "NEET UG is a competitive exam in India, conducted by NTA (national test agency) designed for entrance test for medical aspiring students  "
+  },
+  {
+    "id": 12,
+    "title": "MCA - reality ",
+    "author": "safah khan",
+    "content": "MCA (Masters of computer application) , I'm pursuing it from Dr. B.R Ambetkar marathwada university Aurangabad , MH here faculty is very supportive , more technical subjects and structured schedule"
+  }
+]
