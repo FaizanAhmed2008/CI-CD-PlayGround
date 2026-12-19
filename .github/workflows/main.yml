@@ -1,0 +1,28 @@
+name: Basic CI Workflow
+
+# 1. Triggers: When this workflow should run
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch: 
+
+
+jobs:
+  build-and-test:
+    # The virtual environment (runner) to execute on
+    runs-on: ubuntu-latest
+
+    # 3. Steps: Sequential tasks executed inside the job
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+			
+      - name: Run a one-line script
+        run: echo "Hello, GitHub Actions!"
+
+			
+      - name: Run a multi-line script
+        run: |
+          echo "Checking directory contents..."
+          ls -la
