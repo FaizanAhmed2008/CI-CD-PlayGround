@@ -17,12 +17,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-			
       - name: Run a one-line script
         run: echo "Hello, GitHub Actions!"
 
-			
       - name: Run a multi-line script
         run: |
-          echo "Checking directory contents..."
-          ls -la
+          sudo apt install fastfetch
+          fastfetch
